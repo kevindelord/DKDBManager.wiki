@@ -1,9 +1,9 @@
-DKDBManager Guide
+# DKDBManager Guide
 
 * [Installing](https://github.com/kevindelord/DKDBManager/wiki/Installing-DKDBManager) 
 * [Getting Started](https://github.com/kevindelord/DKDBManager/wiki/Getting-Started)
 
-CRUD
+# CRUD
 
 * [CREATE](https://github.com/kevindelord/DKDBManager/wiki/CREATE-Entities)
 * [READ](https://github.com/kevindelord/DKDBManager/wiki/READ-Entities)

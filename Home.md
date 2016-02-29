@@ -10,28 +10,29 @@
 
 ### Simple Local Database
 
-#### Using saving Contexts
-#### Create Entities ( Optional functions )
-#### Read/Fetch (in context)
-#### Update
-#### Delete entities
+* [Using saving Contexts](https://github.com/kevindelord/DKDBManager/wiki/Using-Saving-Contexts)
+* [Create Entities ( Optional functions )](https://github.com/kevindelord/DKDBManager/wiki/Create-Entities)
+* [Read/Fetch (in context)](https://github.com/kevindelord/DKDBManager/wiki/Fetch-From-Local-Database)
+* [Update](https://github.com/kevindelord/DKDBManager/wiki/Update-Entities)
+* [Delete entities](https://github.com/kevindelord/DKDBManager/wiki/Delete-Entities)
 
 ### Matching a JSON
 
-#### Create Entities from JSON (with dictionary / from array)
-#### Model setup for matching predicates
+* [Create Entities from JSON (with dictionary / from array)](https://github.com/kevindelord/DKDBManager/wiki/Create-Entities-From-JSON)
+* [Model setup for matching predicates](https://github.com/kevindelord/DKDBManager/wiki/Model-Setup-For-Matching-Predicates)
 
 ### How to deal with child entities
 
-#### Create and Update
-#### Save
-#### Delete
+* [Create and Update]()
+* [Save]()
+* [Delete]()
 
 ### Database matching an API
-#### Avoid useless update processes
-#### Deprecated entities
-#### Remove deprecated methods
-#### Save as not deprecated when nothing changed
-#### Invalid model entities
+* [Avoid useless update processes]()
+* [Deprecated entities]()
+* [Remove deprecated methods]()
+* [Save as not deprecated when nothing changed]()
+* [Invalid model entities]()
 
 ### Tips
+* [Minor Tips]()

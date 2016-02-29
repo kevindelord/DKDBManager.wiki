@@ -19,7 +19,7 @@
 ### Matching a JSON
 
 * [Create Entities from JSON (with dictionary / from array)](https://github.com/kevindelord/DKDBManager/wiki/Create-Entities-From-JSON)
-* [Model setup for matching predicates](https://github.com/kevindelord/DKDBManager/wiki/Model-Setup-For-Matching-Predicates)
+* [Model setup for automatic CRUDing](https://github.com/kevindelord/DKDBManager/wiki/Model-Setup-For-Automatic-CRUDing.md)
 
 ### How to deal with child entities
 

@@ -1,5 +1,3 @@
-### Configuration
-
 You can configure how the manager will react on execution.
 
 Add the following **optional** lines before calling the `setup` function:

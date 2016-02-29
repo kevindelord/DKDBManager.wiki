@@ -11,10 +11,8 @@ You could also subclass the DKDBManager and wrap the following in a dedicated cl
 	func application(application: UIApplication, didFinishLaunchingWithOptions launchOptions: [NSObject: AnyObject]?) -> Bool {
 
 		DKDBManager.setup()
-                // Starting at this point your database is ready to use.
-	        // You can now create any object you want.
 
-                return true
+		return true
 	}
 
 	func applicationWillTerminate(application: UIApplication) {

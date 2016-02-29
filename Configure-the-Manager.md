@@ -8,7 +8,7 @@ Add the following **optional** lines before calling the `setup` function:
 
 	DKDBManager.setVerbose(true)
 
-[+ allowUpdate](http://cocoadocs.org/docsets/DKDBManager/0.6.2/Classes/DKDBManager.html#//api/name/allowUpdate) to allow the manager to update the entities when parsing new data.
+[+ allowUpdate](http://cocoadocs.org/docsets/DKDBManager/0.6.2/Classes/DKDBManager.html#//api/name/allowUpdate) to allow the manager to update the entities during the CRUD process.
 
 	DKDBManager.setAllowUpdate(true)
 

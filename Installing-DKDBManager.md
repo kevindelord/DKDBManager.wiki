@@ -13,4 +13,6 @@ Simply import the header file DKDBManager.h in your project's .pch or bridge-hea
 
     #import "DKDBManager.h"
 
+### Swift
+
 If you are using `use_frameworks!` then `import DKDBManager` in the files where you use the library.

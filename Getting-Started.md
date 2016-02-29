@@ -4,8 +4,6 @@ A good practice will be to call this method at the beginning of the `application
 
 The database filename will be generated using the app bundle identifier.
 
-You could also subclass the DKDBManager and wrap the following in a dedicated class. 
-
 	func application(application: UIApplication, didFinishLaunchingWithOptions launchOptions: [NSObject: AnyObject]?) -> Bool {
 
 		DKDBManager.setup()
@@ -20,3 +18,5 @@ You could also subclass the DKDBManager and wrap the following in a dedicated cl
 See also:
 - [setupDatabaseWithName:](http://cocoadocs.org/docsets/DKDBManager/0.6.2/Classes/DKDBManager.html#//api/name/setupDatabaseWithName:)
 - [setupDatabaseWithName:didResetDatabase:](http://cocoadocs.org/docsets/DKDBManager/0.6.2/Classes/DKDBManager.html#//api/name/setupDatabaseWithName:didResetDatabase:)
+
+You could also subclass the DKDBManager and wrap the functions in a dedicated class. 

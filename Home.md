@@ -11,17 +11,15 @@
 ### Simple Local Database
 
 #### Using saving Contexts
-#### Create Entities
-##### Optional (debug) functions
+#### Create Entities ( Optional functions )
 #### Read/Fetch (in context)
 #### Update
 #### Delete entities
 
 ### Matching a JSON
 
-#### Create Entities from JSON
-##### Model setup
-##### Create with dict / from Array
+#### Create Entities from JSON (with dictionary / from array)
+#### Model setup for matching predicates
 
 ### How to deal with child entities
 

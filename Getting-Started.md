@@ -4,17 +4,17 @@ First you need to setup the CoreData stack by using the [setup](http://cocoadocs
 
 A good practice will be to call this method at the beginning of the `application:application didFinishLaunchingWithOptions:launchOptions` method of your `AppDelegate`.
 
-The database filename will be generating using the app’s bundle identifier.
+The database filename will be generated using the app bundle identifier.
 
 You could also subclass the DKDBManager and wrap the following in a dedicated class. 
 
 	func application(application: UIApplication, didFinishLaunchingWithOptions launchOptions: [NSObject: AnyObject]?) -> Bool {
 
-		var didResetDB = DKDBManager.setup()
+		DKDBManager.setup()
                 // Starting at this point your database is ready to use.
 	        // You can now create any object you want.
 
-        return true
+                return true
 	}
 
 	func applicationWillTerminate(application: UIApplication) {

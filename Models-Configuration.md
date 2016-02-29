@@ -5,9 +5,9 @@ The model configuration is done like in any other CoreData project.
 
 Since Xcode 7.2, two files are generated for each class, one with the attributes, one for the additional functionalities.
 
-_Example in Swift_: Plane.swift` and `Plane+CoreDataProperties.swift`
+_Example in Swift_: `Plane.swift` and `Plane+CoreDataProperties.swift`
 
-Plane+CoreDataProperties.swift
+**Plane+CoreDataProperties.swift**
 
     extension Plane {
 
@@ -17,7 +17,7 @@ Plane+CoreDataProperties.swift
 
     }
 
-Plane.swift
+**Plane.swift**
 
     class Plane: NSManagedObject {
 
@@ -25,4 +25,6 @@ Plane.swift
 
     }
 
-__Warning__: If the generated classes are written in Obj-C remember to import the `.h` files in the bridge-header file or `.pch`.
+__Warning__
+
+If the generated classes are written in Obj-C remember to import the `.h` files in the bridge-header file or `.pch`.

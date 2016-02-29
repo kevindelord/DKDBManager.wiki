@@ -1,5 +1,3 @@
-### Models Configuration
-
 The model configuration is done like in any other CoreData project.
 
 1. Create and configure your model entities inside one `.xcdatamodel` or `.xcdatamodeld`.

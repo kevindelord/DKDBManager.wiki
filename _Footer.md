@@ -1,1 +1,1 @@
-Kevin Delord
+Written and maintained by Kevin Delord

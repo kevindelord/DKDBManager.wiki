@@ -1,6 +1,6 @@
 ## One Default Context
 
-Since MagicalRecord [2.3](https://github.com/magicalpanda/MagicalRecord/wiki/Upgrading-to-MagicalRecord-2.3) the logic around the NSManagedObjectContext did change quite a bit.
+Since [MagicalRecord 2.3](https://github.com/magicalpanda/MagicalRecord/wiki/Upgrading-to-MagicalRecord-2.3) the logic around the NSManagedObjectContext did change quite a bit.
 
 When working with Core Data, you will need to deal with NSManagedObjectContext.
 
@@ -67,7 +67,7 @@ Be careful when performing saving operations on the main thread, it could slow d
 
 Nonetheless, this is very useful when you're managing your own threads/queues and need a serial call to create or change data.
 
-	AEDBManager.saveWithBlockAndWait { (savingContext: NSManagedObjectContext) in
+	DKDBManager.saveWithBlockAndWait { (savingContext: NSManagedObjectContext) in
 		// Executed on main thread
 		var localPlane = self.availablePlane.entityInContext(savingContext)
 		localPlane?.origin = "Tokyo"

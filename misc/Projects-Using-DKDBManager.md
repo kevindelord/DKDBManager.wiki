@@ -1,4 +1,4 @@
-`DKDBManager` is used in the following projects:
+**DKDBManager** is used in the following projects:
 
 - [WhiteWall](https://itunes.apple.com/de/app/whitewall-fotolabor-bilder/id745169971)
 - [Pons-SprachKalender](https://itunes.apple.com/de/app/sprachkalender-englisch-taglich/id901382448)
@@ -6,6 +6,11 @@
 - [ERGO ZahnPlan](https://itunes.apple.com/de/app/zahnplan/id882485101)
 - [Digster Music Deals](https://itunes.apple.com/de/app/digster-music-deals/id916738237)
 - Handhelp
-- RezeptBOX
+- Dr. Oetker RezeptBOX
+- Huethig
+- BerlinWall
+- Eismann
+- FrecheFreunde
+- GermanDesignAward
 - Huethig
 - *Your project here*

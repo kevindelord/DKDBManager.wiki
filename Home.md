@@ -30,9 +30,8 @@
 ### Database matching an API
 
 * [Concept](https://github.com/kevindelord/DKDBManager/wiki/Matching-API-Concept)
-* [Avoid useless update processes]()
-* [Deprecated entities]()
-* [Remove deprecated methods]()
+* [Avoidind useless update processes]()
+* [Dealing with deprecated entities](https://github.com/kevindelord/DKDBManager/wiki/How-To-Deal-With-Deprecated-Entities)
 * [Save as not deprecated when nothing changed]()
 * [Invalid model entities]()
 

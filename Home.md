@@ -33,7 +33,7 @@
 * [Avoidind useless update processes]()
 * [Dealing with deprecated entities](https://github.com/kevindelord/DKDBManager/wiki/How-To-Deal-With-Deprecated-Entities)
 * [Save as not deprecated when nothing changed]()
-* [Invalid model entities]()
+* [How to invalidate entities](https://github.com/kevindelord/DKDBManager/wiki/How-To-Invalidate-Entities)
 
 ### Tips
 * [Minor Tips](https://github.com/kevindelord/DKDBManager/wiki/General-Tips)

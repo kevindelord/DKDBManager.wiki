@@ -3,7 +3,7 @@ The model configuration is done like in any other CoreData project.
 1. Create and configure your model entities inside one `.xcdatamodel` or `.xcdatamodeld`.
 2. Generate the NSManagedObject subclasses as you are used to.
 
-Since Xcode 7.2, two files are generated for each class, one with the attributes, one for the additional functionalities.
+Since Xcode 7.2, two files are generated for each class, one for the attributes, one for the additional functionalities.
 
 _Example in Swift_: `Plane.swift` and `Plane+CoreDataProperties.swift`
 

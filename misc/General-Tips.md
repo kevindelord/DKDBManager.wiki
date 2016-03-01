@@ -9,3 +9,4 @@
 ## External Links
 
 - https://github.com/magicalpanda/MagicalRecord/wiki
+- https://github.com/magicalpanda/MagicalRecord/wiki/Working-with-Managed-Object-Contexts

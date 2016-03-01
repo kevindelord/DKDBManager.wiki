@@ -28,6 +28,8 @@
 * [Delete]()
 
 ### Database matching an API
+
+* [Concept](https://github.com/kevindelord/DKDBManager/wiki/Matching-API-Concept.md)
 * [Avoid useless update processes]()
 * [Deprecated entities]()
 * [Remove deprecated methods]()
@@ -35,4 +37,4 @@
 * [Invalid model entities]()
 
 ### Tips
-* [Minor Tips]()
+* [Minor Tips](https://github.com/kevindelord/DKDBManager/wiki/General-Tips.md)

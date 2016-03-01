@@ -1,15 +1,16 @@
-This part explains how to create and configure a single local database that doesn’t need to be updated from an API.
-In this case there is no need for deprecated entities or automatic updates.
+### Create a new entry using a new saving context
 
-As explained earlier, you first need the data inside a NSDictionary object.
-This data will get parsed and the library will apply a CRUD logic on it.
+To create an entity into the local persistent store you need to 'be' in a savingContext.
 
-In each extended class, implement the following methods:
-
-### Create a new entry
+To do so use the appropriate DKDBManager functions.
 
 	DKDBManager.saveWithBlock { (savingContext: NSManagedObjectContext) in
 
 		let plane = Plane.createEntityInContext(savingContext)
-		plane.destination = "Paris"
+		plane.origin = "London"
+        plane.destination = "Paris"
 	}
+
+After that, a new `Plane` entity will be available on the main thread within the default context.
+
+Documentation: [NSManagedObject.createEntityInContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.2/Categories/NSManagedObject+DKDBManager.html#//api/name/createEntityInContext:)

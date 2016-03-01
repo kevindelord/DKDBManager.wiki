@@ -1,6 +1,6 @@
 ## One Default Context
 
-Since [MagicalRecord 2.3](https://github.com/magicalpanda/MagicalRecord/wiki/Upgrading-to-MagicalRecord-2.3) the logic around the NSManagedObjectContext did change quite a bit.
+Since [MagicalRecord 2.3](https://github.com/magicalpanda/MagicalRecord/wiki/Saving-Entities#changes-to-saving-in-magicalrecord-230) the logic around the NSManagedObjectContext did change quite a bit.
 
 When working with Core Data, you will need to deal with NSManagedObjectContext.
 

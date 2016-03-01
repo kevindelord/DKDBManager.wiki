@@ -81,4 +81,11 @@ Documentation: [DKDBManager.saveWithBlockAndWait](http://cocoadocs.org/docsets/D
 
 In case you would like to create or manually deal with NSManagedObjectContext for non-main threads usage, please refer to the [official documentation](https://github.com/magicalpanda/MagicalRecord/wiki/Working-with-Managed-Object-Contexts).
 
+## Make it small!
+
+It is highly recommended to only save small amount of changes to the persistent store.
+
+From the [MagicalRecord documentation](https://github.com/magicalpanda/MagicalRecord/wiki/Saving-Entities):
+
+> Break the task down into smaller saves: Tasks like importing large amounts of data should always be broken down into smaller chunks. There's no one-size-fits all rule for how much data you should be saving in one go, so you'll need to measure your application's performance using a tool like Apple's Instruments and tune appropriately.
 

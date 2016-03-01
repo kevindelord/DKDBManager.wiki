@@ -11,7 +11,7 @@
 ### Simple Local Database
 
 * [Using Saving Contexts](https://github.com/kevindelord/DKDBManager/wiki/Using-Saving-Contexts)
-* [Create Entities ( Optional functions )](https://github.com/kevindelord/DKDBManager/wiki/Create-Entities)
+* [Create Entities](https://github.com/kevindelord/DKDBManager/wiki/Create-Entities)
 * [How to deal with child entities (or relationships)](https://github.com/kevindelord/DKDBManager/wiki/)
 * [Read/Fetch (in context)](https://github.com/kevindelord/DKDBManager/wiki/Fetch-From-Local-Database)
 * [Update](https://github.com/kevindelord/DKDBManager/wiki/Update-Entities)

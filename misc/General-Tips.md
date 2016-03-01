@@ -5,3 +5,7 @@
 - Subclass the DKDBManager and use this new class to add more DB related functions. It keeps the `AppDelegate` cleaner.
 
 - Generate the model classes in Obj-C. You will have no trouble with `optional` variables. Plus, the `NSSet` objects for `to-many`-relationships in the DB will have additional functions.
+
+## External Links
+
+- https://github.com/magicalpanda/MagicalRecord/wiki

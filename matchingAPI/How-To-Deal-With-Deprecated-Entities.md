@@ -37,3 +37,21 @@ To avoid such problems, implement the function [- saveEntityAsNotDeprecated](htt
 
 For more information, see the **How to deal with child entities** section.
 
+### Child entities deprecation
+
+When a parent entity got **saved as not deprecated** (manually or through the CRUD process) the [- updateWithDictionary:](http://cocoadocs.org/docsets/DKDBManager/0.5.2/Categories/NSManagedObject+DKDBManager.html#//api/name/updateWithDictionary:) function is not called and no CRUD logic reaches the child entities.
+
+To complete the _cascade process_ to save the child entities, each model class should implement the [- saveEntityAsNotDeprecated](http://cocoadocs.org/docsets/DKDBManager/0.5.2/Categories/NSManagedObject+DKDBManager.html#//api/name/saveEntityAsNotDeprecated) method and forward it to its children.
+
+	public override func saveEntityAsNotDeprecated() {
+		// Method to save/store the current object AND all its child relations as not deprecated.
+		super.saveEntityAsNotDeprecated()
+
+		// Forward the process
+		for page in (self.pages as? Set<Page> ?? []) {
+			page.saveEntityAsNotDeprecated()
+		}
+	}
+
+For more information about **deprecated entities** please read the **Database matching an API** section.
+

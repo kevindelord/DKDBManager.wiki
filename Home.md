@@ -19,7 +19,7 @@
 ### Matching a JSON
 
 * [Create Entities from JSON (with dictionary / from array)](https://github.com/kevindelord/DKDBManager/wiki/Create-Entities-From-JSON)
-* [Model setup for automatic CRUDing](https://github.com/kevindelord/DKDBManager/wiki/Model-Setup-For-Automatic-CRUDing.md)
+* [Model setup for automatic CRUDing](https://github.com/kevindelord/DKDBManager/wiki/Model-Setup-For-Automatic-CRUDing)
 
 ### How to deal with child entities
 
@@ -29,7 +29,7 @@
 
 ### Database matching an API
 
-* [Concept](https://github.com/kevindelord/DKDBManager/wiki/Matching-API-Concept.md)
+* [Concept](https://github.com/kevindelord/DKDBManager/wiki/Matching-API-Concept)
 * [Avoid useless update processes]()
 * [Deprecated entities]()
 * [Remove deprecated methods]()
@@ -37,4 +37,4 @@
 * [Invalid model entities]()
 
 ### Tips
-* [Minor Tips](https://github.com/kevindelord/DKDBManager/wiki/General-Tips.md)
+* [Minor Tips](https://github.com/kevindelord/DKDBManager/wiki/General-Tips)

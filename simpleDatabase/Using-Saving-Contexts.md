@@ -63,7 +63,7 @@ Documentation: [DKDBManager.saveWithBlock:completion:](http://cocoadocs.org/docs
 
 It is also possible to synchronously executes and saves modifications into the persistent store.
 
-Be careful when performing saving operations on the main thread, it could slow down your application.
+Be careful when performing **saving operations on the main thread**, it could slow down your application.
 
 Nonetheless, this is very useful when you're managing your own threads/queues and need a serial call to create or change data.
 

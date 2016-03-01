@@ -12,10 +12,10 @@
 
 * [Using Saving Contexts](https://github.com/kevindelord/DKDBManager/wiki/Using-Saving-Contexts)
 * [Create Entities](https://github.com/kevindelord/DKDBManager/wiki/Create-Entities)
+* [Read Entities](https://github.com/kevindelord/DKDBManager/wiki/Fetch-From-Local-Database)
+* [Update Entities](https://github.com/kevindelord/DKDBManager/wiki/Update-Entities)
+* [Delete Entities](https://github.com/kevindelord/DKDBManager/wiki/Delete-Entities)
 * [How to deal with child entities (or relationships)](https://github.com/kevindelord/DKDBManager/wiki/)
-* [Read/Fetch (in context)](https://github.com/kevindelord/DKDBManager/wiki/Fetch-From-Local-Database)
-* [Update](https://github.com/kevindelord/DKDBManager/wiki/Update-Entities)
-* [Delete entities](https://github.com/kevindelord/DKDBManager/wiki/Delete-Entities)
 
 ### Matching a JSON
 

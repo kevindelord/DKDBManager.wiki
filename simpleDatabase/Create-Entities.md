@@ -6,6 +6,9 @@ To do so use the appropriate DKDBManager functions.
 
 	DKDBManager.saveWithBlock { (savingContext: NSManagedObjectContext) in
 
+        // Perform saving code here, against the `savingContext` instance.
+        // Everything done in this block will occur on a background thread.
+
 		let plane = Plane.createEntityInContext(savingContext)
 		plane.origin = "London"
         plane.destination = "Paris"

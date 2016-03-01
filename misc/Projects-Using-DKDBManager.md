@@ -6,6 +6,7 @@
 - [ERGO ZahnPlan](https://itunes.apple.com/de/app/zahnplan/id882485101)
 - [Digster Music Deals](https://itunes.apple.com/de/app/digster-music-deals/id916738237)
 - Handhelp
+- Handhelp Life Care
 - Dr. Oetker RezeptBOX
 - Huethig
 - BerlinWall
@@ -13,4 +14,5 @@
 - FrecheFreunde
 - GermanDesignAward
 - Huethig
-- *Your project here*
+
+Let the people know that you are using this library ! Submit a PR :]

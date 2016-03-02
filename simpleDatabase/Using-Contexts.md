@@ -17,11 +17,13 @@ This will be the same as:
 
 	Plane.MR_findFirstInContext(NSManagedObjectContext.MR_defaultContext())
 
+Read the dedicated [page](https://github.com/kevindelord/DKDBManager/wiki/Fetch-Entities) to fetch entities between contexts.
+
 ## Saving Contexts
 
 All saving functions provided are executed on a background thread. This way, your database management will not impact the UI performance of your app.
 
-Those functions provide a new NSManagedObjectContext. This context must be used to _CRUD_ your entities. In the end this context will be 'merge' into the default one.
+Those functions provide a new NSManagedObjectContext. This context must be used to _CRUD_ your entities. In the end this context will be saved ( or 'merge' ) into the default one.
 
 **TODO: picture**
 

@@ -1,4 +1,4 @@
-## FETCH entities with MagicalRecord
+## Fetch entities with MagicalRecord
 
 To **read** or **fetch** entities in the default context you need to use `NSPredicate` and [Magical Record](https://github.com/magicalpanda/MagicalRecord).
 
@@ -43,10 +43,10 @@ In case you would like to use an entity fetched from the main context inside ano
 		let localPlane = plane.entityInContext(savingContext)
 	}
 
-Documentation: [NSManagedObjectContext.entityInContext:]()
+Documentation: [NSManagedObjectContext.entityInContext:](TODO)
 
 Once you are back on the main thread within the default context, you might need to fetch the entity again:
 
 	plane = plane.entityInDefaultContext()
 
-Documentation: [NSManagedObjectContext.entityInDefaultContext]()
+Documentation: [NSManagedObjectContext.entityInDefaultContext](TODO)

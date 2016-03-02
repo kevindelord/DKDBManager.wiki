@@ -4,7 +4,7 @@ If your models are correctly configured, the functions [primaryPredicateWithDict
 
 And then use one of the following functions:
 
-[NSManagedObject.createEntityFromDictionary:inContext:completion:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Categories/NSManagedObject+DKDBManager.html#//api/name/createEntityFromDictionary:inContext:completion:)
+[createEntityFromDictionary:inContext:completion:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Categories/NSManagedObject+DKDBManager.html#//api/name/createEntityFromDictionary:inContext:completion:)
 
 	let planeJSON = ["origin":"Paris", "destination":"London"]
 	Plane.createEntityFromDictionary(planeJSON, inContext: savingContext, completion: { (newPlane: AnyObject?, state: DKDBManagedObjectState) in
@@ -21,14 +21,14 @@ And then use one of the following functions:
 
 To learn more about the `.Save` and `.Delete` states, please see this [page](TODO)
 
-[NSManagedObject.createEntityFromDictionary:inContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Categories/NSManagedObject+DKDBManager.html#//api/name/createEntityFromDictionary:inContext:)
+[createEntityFromDictionary:inContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Categories/NSManagedObject+DKDBManager.html#//api/name/createEntityFromDictionary:inContext:)
 
 	let planeJSON = ["origin":"Paris", "destination":"London"]
 	let plane = Plane.createEntityFromDictionary(planeJSON, inContext: savingContext)
 
 If you have multiple entities inside one array use:
 
-[NSManagedObject.createEntitiesFromArray:inContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Categories/NSManagedObject+DKDBManager.html#//api/name/createEntitiesFromArray:inContext:)
+[createEntitiesFromArray:inContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Categories/NSManagedObject+DKDBManager.html#//api/name/createEntitiesFromArray:inContext:)
 
 	let planesJSON = [["origin":"Paris", "destination":"London"], ["origin":"Tokyo", "destination":"Sydney"]]
 	let planes = Plane.createEntitiesFromArray(planesJSON, inContext: savingContext)

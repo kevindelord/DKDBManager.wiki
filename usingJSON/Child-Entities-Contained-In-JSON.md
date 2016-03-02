@@ -9,7 +9,7 @@ Some other functions must be implemented.
 
 ### Create and Update
 
-The function [- updateWithDictionary:](http://cocoadocs.org/docsets/DKDBManager/0.5.2/Categories/NSManagedObject+DKDBManager.html#//api/name/updateWithDictionary:) should be used to forward the CRUD process to the child classes.
+The function [updateWithDictionary:](http://cocoadocs.org/docsets/DKDBManager/0.5.2/Categories/NSManagedObject+DKDBManager.html#//api/name/updateWithDictionary:) should be used to forward the CRUD process to the child classes.
 
 	override public func updateWithDictionary(dictionary: [NSObject : AnyObject]!) {
 		// Update attributes

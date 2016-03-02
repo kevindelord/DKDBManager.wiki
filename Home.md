@@ -10,9 +10,9 @@
 
 ### Simple Local Database
 
-* [Using Saving Contexts](https://github.com/kevindelord/DKDBManager/wiki/Using-Saving-Contexts)
+* [Using Contexts](https://github.com/kevindelord/DKDBManager/wiki/Using-Contexts)
 * [Create Entities](https://github.com/kevindelord/DKDBManager/wiki/Create-Entities)
-* [Read Entities](https://github.com/kevindelord/DKDBManager/wiki/Fetch-From-Local-Database)
+* [Read Entities](https://github.com/kevindelord/DKDBManager/wiki/Read-Entities)
 * [Update Entities](https://github.com/kevindelord/DKDBManager/wiki/Update-Entities)
 * [Delete Entities](https://github.com/kevindelord/DKDBManager/wiki/Delete-Entities)
 * [How to deal with child entities (or relationships)](https://github.com/kevindelord/DKDBManager/wiki/)

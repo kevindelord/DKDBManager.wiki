@@ -18,8 +18,8 @@
 
 ### Matching a JSON
 
-* [Create Entities from JSON (with dictionary / from array)](https://github.com/kevindelord/DKDBManager/wiki/Create-Entities-From-JSON)
 * [Model setup for automatic CRUDing](https://github.com/kevindelord/DKDBManager/wiki/Model-Setup-For-Automatic-CRUDing)
+* [CRUD Entities from JSON](https://github.com/kevindelord/DKDBManager/wiki/Create-Entities-From-JSON)
 * [Relationships contained in JSON](https://github.com/kevindelord/DKDBManager/wiki/Child-Entities-Contained-In-JSON)
 
 ### Database matching an API

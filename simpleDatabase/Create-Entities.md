@@ -24,4 +24,4 @@ Documentation: [NSManagedObject.createEntityInContext:](http://cocoadocs.org/doc
 
 You can call the `createEntityInContext` function within every `save` function of the library.
 
-Please see the [Save And Update Entities](TODO) to learn more about asynchronous and synchronous save.
+Please see the [Save And Update Entities](https://github.com/kevindelord/DKDBManager/wiki/Save-And-Update-Entities) to learn more about asynchronous and synchronous save.

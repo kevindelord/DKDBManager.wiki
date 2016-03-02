@@ -12,8 +12,8 @@
 
 * [Using Contexts](https://github.com/kevindelord/DKDBManager/wiki/Using-Contexts)
 * [Create Entities](https://github.com/kevindelord/DKDBManager/wiki/Create-Entities)
-* [Read Entities](https://github.com/kevindelord/DKDBManager/wiki/Read-Entities)
-* [Update Entities](https://github.com/kevindelord/DKDBManager/wiki/Update-Entities)
+* [Fetch Entities](https://github.com/kevindelord/DKDBManager/wiki/Fetch-Entities)
+* [Save And Update Entities](https://github.com/kevindelord/DKDBManager/wiki/Save-And-Update-Entities)
 * [Delete Entities](https://github.com/kevindelord/DKDBManager/wiki/Delete-Entities)
 * [How to deal with child entities (or relationships)](https://github.com/kevindelord/DKDBManager/wiki/How-To-Deal-With-Child-Entities)
 

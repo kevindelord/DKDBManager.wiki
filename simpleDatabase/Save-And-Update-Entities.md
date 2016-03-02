@@ -19,7 +19,7 @@ Because the saving block in executed on another thread using another context, yo
 	}
 
 
-At the end of this block, all performed operations will be 'merged' into the Default Context and usable on the main thread.
+At the end of this block, all performed operations will be saved ( or 'merged' ) into the Default Context and usable on the main thread.
 
 Documentation: [DKDBManager.saveWithBlock:](http://cocoadocs.org/docsets/DKDBManager/0.6.2/Classes/DKDBManager.html#//api/name/saveWithBlock:)
 

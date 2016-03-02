@@ -1,6 +1,6 @@
-## READ or fetch entities with MagicalRecord
+## FETCH entities with MagicalRecord
 
-To **read** the entities in the default context you need to fetch them using `NSPredicate` and [Magical Record](https://github.com/magicalpanda/MagicalRecord).
+To **read** or **fetch** entities in the default context you need to use `NSPredicate` and [Magical Record](https://github.com/magicalpanda/MagicalRecord).
 
 The [official documentation](https://github.com/magicalpanda/MagicalRecord/wiki/Fetching-Entities) shows how to use predicates, sorting attributes, etc.
 

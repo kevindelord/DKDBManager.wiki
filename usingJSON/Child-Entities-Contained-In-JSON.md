@@ -1,5 +1,3 @@
-## How to deal with child entities contained in JSON
-
 The recommended logic about child entities is to directly add their information in their parent's data.
 Meaning, the NSDictionary object used to create a parent entity should also contains the information to create the child entities.
 

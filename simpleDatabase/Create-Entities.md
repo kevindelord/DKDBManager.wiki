@@ -25,3 +25,11 @@ Documentation: [NSManagedObject.createEntityInContext:](http://cocoadocs.org/doc
 You can call the `createEntityInContext` function within every `save` function of the library.
 
 Please see the [Save And Update Entities](https://github.com/kevindelord/DKDBManager/wiki/Save-And-Update-Entities) to learn more about asynchronous and synchronous save.
+
+## Child entities or relantionships
+
+In most databases, you need to have relations between objects.
+
+The DKDBManager does not change that logic nor simplifies it.
+
+Please checkout the official [Apple documentation](https://developer.apple.com/library/mac/documentation/Cocoa/Conceptual/CoreData/HowManagedObjectsarerelated.html). 

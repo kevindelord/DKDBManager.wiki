@@ -21,22 +21,24 @@ If you need more information on how to create a NSPredicate object, please read 
 For example:
 
 	override class func primaryPredicateWithDictionary(dictionary: [NSObject:AnyObject]?) -> NSPredicate? {
-
-		// The CRUD process will only take the first entity created (if any) and update it. By doing so only ONE entity will ever be created.
-		return nil
-
-		// The CRUD process will always create a new entity.
-		return NSPredicate(format: "FALSEPREDICATE")
-
-		// The CRUD process will use a random entity in the database. Should not be used.
-		return NSPredicate(format: "TRUEPREDICATE")
-
-		// Otherwise, a valid predicate to match one specific entity.
+		// Return a valid predicate to match one specific entity.
 		// For example, a plane could be fetched by its origin and destination attributes.
 		let origin = GET_STRING(dictionary, "origin")
 		let destination = GET_STRING(dictionary, "destination")
 		return NSPredicate(format: "origin == %@ && destination == %@", origin, destination)
     }
+
+If you need the CRUD process to only take the first entity created (if any) and update it (only ONE entity will ever be created):
+
+	return nil
+
+If you need the CRUD process to always create a new entity (default behavior):
+
+	return NSPredicate(format: "FALSEPREDICATE")
+
+If you need the CRUD process to use a random entity in the database (that's dangerous):
+
+	return NSPredicate(format: "TRUEPREDICATE")
 
 ## Update With Dictionary
 

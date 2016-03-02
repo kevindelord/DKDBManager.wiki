@@ -21,7 +21,7 @@ Because the saving block in executed on another thread using another context, yo
 
 At the end of this block, all performed operations will be saved ( or 'merged' ) into the Default Context and usable on the main thread.
 
-Documentation: [DKDBManager.saveWithBlock:](http://cocoadocs.org/docsets/DKDBManager/0.6.2/Classes/DKDBManager.html#//api/name/saveWithBlock:)
+Documentation: [DKDBManager.saveWithBlock:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Classes/DKDBManager.html#//api/name/saveWithBlock:)
 
 ## Asynchronous Save With Completion
 
@@ -40,7 +40,7 @@ To perform an action after this save block is completed, you can fill in a compl
 
 As the completion block is called on the main thread, it is safe to trigger UI updates.
 
-Documentation: [DKDBManager.saveWithBlock:completion:](http://cocoadocs.org/docsets/DKDBManager/0.6.2/Classes/DKDBManager.html#//api/name/saveWithBlock:completion:)
+Documentation: [DKDBManager.saveWithBlock:completion:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Classes/DKDBManager.html#//api/name/saveWithBlock:completion:)
 
 ## Synchronous Save
 
@@ -58,7 +58,7 @@ Nonetheless, this is very useful when you're managing your own threads/queues an
 	}
 	self.tableView.reloadData()
 
-Documentation: [DKDBManager.saveWithBlockAndWait](http://cocoadocs.org/docsets/DKDBManager/0.6.2/Classes/DKDBManager.html#//api/name/saveWithBlockAndWait:)
+Documentation: [DKDBManager.saveWithBlockAndWait](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Classes/DKDBManager.html#//api/name/saveWithBlockAndWait:)
 
 ## Make it small
 

@@ -18,7 +18,7 @@ At the end of this execution block, all changes will saved ( or 'merged' ) into 
 
 After that, a new `Plane` entity will be available on the main thread within the default context.
 
-Documentation: [NSManagedObject.createEntityInContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.2/Categories/NSManagedObject+DKDBManager.html#//api/name/createEntityInContext:)
+Documentation: [NSManagedObject.createEntityInContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Categories/NSManagedObject+DKDBManager.html#//api/name/createEntityInContext:)
 
 ### Different saving methods
 

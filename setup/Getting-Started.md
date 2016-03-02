@@ -1,4 +1,4 @@
-At every app start, the CoreData stack needs to be initialised by using the [setup](http://cocoadocs.org/docsets/DKDBManager/0.6.2/Classes/DKDBManager.html#//api/name/setup) function.
+At every app start, the CoreData stack needs to be initialised by using the [setup](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Classes/DKDBManager.html#//api/name/setup) function.
 
 A good practice will be to call this method at the beginning of the `application:application didFinishLaunchingWithOptions:launchOptions` method of your `AppDelegate`.
 
@@ -18,7 +18,7 @@ and
 	}
 
 See also:
-- [setupDatabaseWithName:](http://cocoadocs.org/docsets/DKDBManager/0.6.2/Classes/DKDBManager.html#//api/name/setupDatabaseWithName:)
-- [setupDatabaseWithName:didResetDatabase:](http://cocoadocs.org/docsets/DKDBManager/0.6.2/Classes/DKDBManager.html#//api/name/setupDatabaseWithName:didResetDatabase:)
+- [setupDatabaseWithName:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Classes/DKDBManager.html#//api/name/setupDatabaseWithName:)
+- [setupDatabaseWithName:didResetDatabase:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Classes/DKDBManager.html#//api/name/setupDatabaseWithName:didResetDatabase:)
 
 You could also subclass the DKDBManager and wrap the functions in a dedicated class.

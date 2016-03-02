@@ -1,5 +1,3 @@
-## How to CREATE entities from JSON
-
 To **create** new entities from a JSON you need to have your data inside a NSDictionary object.
 
 If your models are correctly configured, the functions [primaryPredicateWithDictionary:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Categories/NSManagedObject+DKDBManager.html#//api/name/primaryPredicateWithDictionary:) and [updateWithDictionary:inContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Categories/NSManagedObject+DKDBManager.html#//api/name/updateWithDictionary:inContext:) will be called. The manager will either create a new entity or update an existing one.

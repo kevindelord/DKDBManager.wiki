@@ -57,7 +57,7 @@ In this case initiate the CRUD process from this function.
 		super.updateWithDictionary(dictionary, inContext: savingContext)
 		// Update attributes
 		self.origin 		= GET_STRING(dictionary, "origin")
-		self.destination 	= GET_NUMBER(dictionary, "destination")
+		self.destination 	= GET_STRING(dictionary, "destination")
 		// Child entities
 		self.passengers 	= Passenger.createEntitiesFromArray(GET_ARRAY(dictionary, "passengers"), inContext: savingContext)
 	}

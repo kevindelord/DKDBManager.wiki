@@ -29,6 +29,8 @@ In the end this context will be saved ( or 'merge' ) into the default one.
 
 **TODO: picture**
 
+To learn more about saving in context, read the dedicated page: [Save And Update Entities](https://github.com/kevindelord/DKDBManager/wiki/Save-And-Update-Entities).
+
 ## Manually create new contexts
 
 In case you would like to create or manually deal with NSManagedObjectContext for non-main threads usage, please refer to the [official documentation](https://github.com/magicalpanda/MagicalRecord/wiki/Working-with-Managed-Object-Contexts).

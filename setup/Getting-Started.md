@@ -11,6 +11,8 @@ The database filename will be generated from the app bundle identifier.
 		return true
 	}
 
+and
+
 	func applicationWillTerminate(application: UIApplication) {
 		DKDBManager.cleanUp()
 	}

@@ -15,7 +15,7 @@
 * [Read Entities](https://github.com/kevindelord/DKDBManager/wiki/Read-Entities)
 * [Update Entities](https://github.com/kevindelord/DKDBManager/wiki/Update-Entities)
 * [Delete Entities](https://github.com/kevindelord/DKDBManager/wiki/Delete-Entities)
-* [How to deal with child entities (or relationships)](https://github.com/kevindelord/DKDBManager/wiki/)
+* [How to deal with child entities (or relationships)](https://github.com/kevindelord/DKDBManager/wiki/How-To-Deal-With-Child-Entities)
 
 ### Matching a JSON
 

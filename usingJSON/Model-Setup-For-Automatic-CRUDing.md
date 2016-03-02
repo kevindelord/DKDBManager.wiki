@@ -10,7 +10,7 @@ The two following functions will be automatically called by the CRUD process.
 
 Override this function to create a predicate used in the CRUD process to find the right entity corresponding to the given dictionary.
 
-- Documentation: [+ primaryPredicateWithDictionary:](http://cocoadocs.org/docsets/DKDBManager/0.5.2/Categories/NSManagedObject+DKDBManager.html#//api/name/primaryPredicateWithDictionary:)
+- Documentation: [+ primaryPredicateWithDictionary:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Categories/NSManagedObject+DKDBManager.html#//api/name/primaryPredicateWithDictionary:)
 
 The predicate returned is used in the CRUD process to fetch an entity from the database. The manager will then create a new entity or update/delete an existing one.
 
@@ -42,7 +42,7 @@ For example:
 
 Override to update the current entity with a given dictionary.
 
-- Documentation: [- updateWithDictionary:](http://cocoadocs.org/docsets/DKDBManager/0.5.2/Categories/NSManagedObject+DKDBManager.html#//api/name/updateWithDictionary:) to update the current entity with a given dictionary.
+- Documentation: [- updateWithDictionary:inContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Categories/NSManagedObject+DKDBManager.html#//api/name/updateWithDictionary:inContext:)
 
 Use this function and the given parameter to update the attributes of the current entity.
 

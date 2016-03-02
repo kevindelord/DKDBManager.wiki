@@ -1,4 +1,4 @@
-## How to CREATE entities
+## How to CREATE entities from JSON
 
 To **create** new entities in the current context you need to have your data inside a NSDictionary object.
 And then use one of the following functions:

@@ -32,3 +32,9 @@ In the end this context will be saved ( or 'merge' ) into the default one.
 ## Manually create new contexts
 
 In case you would like to create or manually deal with NSManagedObjectContext for non-main threads usage, please refer to the [official documentation](https://github.com/magicalpanda/MagicalRecord/wiki/Working-with-Managed-Object-Contexts).
+
+## Save on the default context
+
+Technically you could create, save or delete entities on the main thread using the default context.
+
+But this is highly not recommended as it might slow down your application, and that your changes will never be saved to the persistent store.

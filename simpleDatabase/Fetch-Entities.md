@@ -43,10 +43,10 @@ In case you would like to use an entity fetched from the main context inside ano
 		let localPlane = plane.entityInContext(savingContext)
 	}
 
-Documentation: [NSManagedObjectContext.entityInContext:](TODO)
+Documentation: [NSManagedObjectContext.entityInContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Categories/NSManagedObject+DKDBManager.html#//api/name/entityInContext:)
 
 Once you are back on the main thread within the default context, you might need to fetch the entity again:
 
 	plane = plane.entityInDefaultContext()
 
-Documentation: [NSManagedObjectContext.entityInDefaultContext](TODO)
+Documentation: [NSManagedObjectContext.entityInDefaultContext](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Categories/NSManagedObject+DKDBManager.html#//api/name/entityInDefaultContext)

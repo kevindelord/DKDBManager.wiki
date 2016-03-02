@@ -1,6 +1,6 @@
 ## Asynchronous Save
 
-As [explained earlier](https://github.com/kevindelord/DKDBManager/wiki/Using-Contexts), when you want to create or update entities, you need a saving context.
+As [explained earlier](https://github.com/kevindelord/DKDBManager/wiki/Using-Contexts), when you want to create, update or delete entities, you need a saving context.
 
 You cannot use an entity fetched from the default context into the new one. You need to fetch it again from the current context using `entityInContext`
 

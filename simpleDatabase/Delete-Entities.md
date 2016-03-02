@@ -1,41 +1,54 @@
-## How to DELETE entities
+## How to delete one entity
 
-To **delete** an entity use [- deleteEntityWithReason:](http://cocoadocs.org/docsets/DKDBManager/0.5.2/Categories/NSManagedObject+DKDBManager.html#//api/name/deleteEntityWithReason:). It will delete the current entity, log the reason (if logging is enabled) and forward the delete process to the child entities using the function [- deleteChildEntities](http://cocoadocs.org/docsets/DKDBManager/0.5.2/Categories/NSManagedObject+DKDBManager.html#//api/name/deleteChildEntities) (see _How to deal with child entities_).
+As [explained earlier](https://github.com/kevindelord/DKDBManager/wiki/Using-Contexts), when you want to create, update or delete entities, you need a saving context.
 
-	aBook.deleteEntityWithReason("removed by user")
+To **delete** an entity use [- deleteEntityWithReason:inContext:](TODO). It will delete the current entity, log the reason (if logging is enabled).
 
-If you want to be more radical and remove all entities for the current class you can use [+ deleteAllEntities](http://cocoadocs.org/docsets/DKDBManager/0.5.2/Categories/NSManagedObject+DKDBManager.html#//api/name/deleteAllEntities) or [+ deleteAllEntitiesForClass:](http://cocoadocs.org/docsets/DKDBManager/0.5.2/Classes/DKDBManager.html#//api/name/deleteAllEntitiesForClass:).
+The first parameter explains why the entity is getting removed from the local database.
 
-	Book.deleteAllEntities()
+	aPlane.deleteEntityWithReason("flight cancelled", inContext: savingContext)
 
-	// - OR -
+## How to delete all entities
 
-	DKDBManager.deleteAllEntitiesForClass(Book)
+If you want to be more radical and remove all entities for the current class you can use [+ deleteAllEntitiesInContext:](TODO) or [+ deleteAllEntitiesForClass:inContext:](TODO).
 
-**Attention**, if you call [+ deleteAllEntities](http://cocoadocs.org/docsets/DKDBManager/0.5.2/Classes/DKDBManager.html#//api/name/deleteAllEntities) on the DKDBManager all entities for all classes will be deleted.
+	Plane.deleteAllEntities(savingContext)
 
-	DKDBManager.deleteAllEntities()
+Or
+
+	DKDBManager.deleteAllEntitiesForClass(Plane, inContext: savingContext)
+
+**Attention**, if you call [DKDBManager.deleteAllEntitiesInContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.2/Classes/DKDBManager.html#//api/name/deleteAllEntitiesInContext) all entities for all classes will be deleted.
+
+	DKDBManager.deleteAllEntitiesInContext(savingContext)
 
 
-### Delete Child Entities
+## Delete child entities or external assets
 
 The CRUD process or a specific user action might needs to **delete an entity**.
-In most cases the child entities need to be removed as well.
 
-This _cascade removal_ allows the developer to remove a complete structure of entities in just one single line:
+In most cases, if a parent entity is removed, the child entities need to be removed as well.
 
-	// Delete a book and all its pages and other child entities
-	aBook.deleteWithReason("user does not want it anymore") 
+Following this concept of _cascade removal_, the developer can easily remove a complete structure of entities.
 
-To make sure the `pages` of this deleted `book` are also deleted implement the [- deleteChildEntities](http://cocoadocs.org/docsets/DKDBManager/0.5.2/Categories/NSManagedObject+DKDBManager.html#//api/name/deleteChildEntities) function.
+**For example:**
 
-	// remove all children of the current object
-    public override func deleteChildEntities() {
-        // super call
-        super.deleteChildEntities()
+To make sure the `passengers` of one deleted `plane` are also removed, override the `deleteEntityWithReason:inContext:` function.
 
-		// Forward the delete process to every child.
-        for page in (self.pages as? Set<Page> ?? []) {
-			page.deleteEntityWithReason("parent book removed")
-		}
+The expected behavior is to remove any data stored on the disk (like image assets) **and** to forward the destruction process to its child entities.
+
+	override func deleteEntityWithReason(reason: String?, inContext savingContext: NSManagedObjectContext) {
+
+	    // Remove extra assets
+	    AssetManager.removeCachedImage(self.anImageStoreOnTheDevice)
+
+	    // Forward the destruction process and its reason to every child entities.
+	    for passenger in self.passengers {
+	        passenger.deleteEntityWithReason("parent plane cancelled", inContext: savingContext)
+	    }
+
+	    // Call the super function
+	    super.deleteEntityWithReason(reason, inContext: savingContext)
 	}
+
+The super function should be called after removing child and local entitities.

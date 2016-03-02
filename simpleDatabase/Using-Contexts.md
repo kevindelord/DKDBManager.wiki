@@ -23,7 +23,9 @@ Read the dedicated [page](https://github.com/kevindelord/DKDBManager/wiki/Fetch-
 
 All saving functions provided are executed on a background thread. This way, your database management will not impact the UI performance of your app.
 
-Those functions provide a new NSManagedObjectContext. This context must be used to _CRUD_ your entities. In the end this context will be saved ( or 'merge' ) into the default one.
+Those functions provide a new NSManagedObjectContext. This context must be used to create, update or delete an entity.
+
+In the end this context will be saved ( or 'merge' ) into the default one.
 
 **TODO: picture**
 

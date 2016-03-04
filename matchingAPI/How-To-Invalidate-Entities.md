@@ -31,4 +31,6 @@ Here is an example of implementation for a `Baggage`:
 
 Check and delete the current entity if invalid within a given context.
 
+This function verifies the validity of the current entity with the function `invalidReason`.
+
 	aBook.deleteIfInvalidInContext(savingContext)

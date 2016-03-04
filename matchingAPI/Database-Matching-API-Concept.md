@@ -1,5 +1,3 @@
-## Database matching an API
-
 For many projects it is required to match a database hosted on a server and accessible through an API.
 In most cases it delivers a big JSON data containing all informations about the entities.
 

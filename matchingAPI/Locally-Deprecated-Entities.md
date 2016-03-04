@@ -1,5 +1,3 @@
-### Locally deprecated entities
-
 A **locally deprecated entity** is a NSManaged object not saved as `not deprecated` in the DKDBManager.
 
 An object not saved as not deprecated is:
@@ -24,9 +22,12 @@ Call this function within a saving context after executing the CRUD process (e.g
 		Plane.createEntityFromDictionary(data, inContext:savingContext)
 
 		// Remove all deprecated entities (not set as 'not deprecated')
-		DKDBManager.removeDeprecatedEntities()
-
+		DKDBManager.removeDeprecatedEntitiesInContext(savingContext)
 	}
+
+See also:
+
+- [removeDeprecatedEntitiesInContext:forClass:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Classes/DKDBManager.html#//api/name/removeDeprecatedEntitiesInContext:forClass:)
 
 ### [deleteIfInvalidInContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Categories/NSManagedObject+DKDBManager.html#//api/name/deleteIfInvalidInContext:)
 
@@ -45,33 +46,28 @@ In such case, you have to check and remove the deprecated entities manually usin
         }
     }
 
-### Save as not deprecated when nothing changed
+
+### [saveEntityAsNotDeprecated](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Categories/NSManagedObject+DKDBManager.html#//api/name/saveEntityAsNotDeprecated)
+
+Override this function to store the current object and all its child relations as not deprecated.
 
 If an entity did not change in the backend but is still sent through the API, your local database needs to save it as not deprecated.
-But, as explained previously, if nothing changed the _cascading update process_ will stop on the first entity and not forward the process to its children.
-By doing so they won't get updated nor saved as not deprecated.
+But, as explained [previously](https://github.com/kevindelord/DKDBManager/wiki/Avoiding-Useless-Update-Processes#regarding-child-entities), if nothing changed the _cascading update process_ will stop on the first entity and not forward it the process to its children.
 
-When the [+ removeDeprecatedEntities](http://cocoadocs.org/docsets/DKDBManager/0.5.2/Classes/DKDBManager.html#//api/name/removeDeprecatedEntities) occurs those unsaved entities will be removed.
+By doing so, the CRUD logic will not reach them and they will not get updated nor saved as not deprecated.
 
-To avoid such problems, implement the function [- saveEntityAsNotDeprecated](http://cocoadocs.org/docsets/DKDBManager/0.5.2/Categories/NSManagedObject+DKDBManager.html#//api/name/saveEntityAsNotDeprecated) inside your NSManagedObject subclasses. It will be called on the first valid parent model object and will be forwarded to every child.
+Problem: when the [removeDeprecatedEntitiesInContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Classes/DKDBManager.html#//api/name/removeDeprecatedEntitiesInContext:) occurs those unsaved entities will be removed.
 
-For more information, see the **How to deal with child entities** section.
+To avoid such problems, override this function, call the `super` function and forward the process to every child entities.
 
-### Child entities deprecation
-
-When a parent entity got **saved as not deprecated** (manually or through the CRUD process) the [- updateWithDictionary:](http://cocoadocs.org/docsets/DKDBManager/0.5.2/Categories/NSManagedObject+DKDBManager.html#//api/name/updateWithDictionary:) function is not called and no CRUD logic reaches the child entities.
-
-To complete the _cascading process_ to save the child entities, each model class should implement the [- saveEntityAsNotDeprecated](http://cocoadocs.org/docsets/DKDBManager/0.5.2/Categories/NSManagedObject+DKDBManager.html#//api/name/saveEntityAsNotDeprecated) method and forward it to its children.
-
-	public override func saveEntityAsNotDeprecated() {
-		// Method to save/store the current object AND all its child relations as not deprecated.
+	override func saveEntityAsNotDeprecated() {
+		// Call the super function to store the current object
 		super.saveEntityAsNotDeprecated()
 
-		// Forward the process
-		for page in (self.pages as? Set<Page> ?? []) {
-			page.saveEntityAsNotDeprecated()
+		// Forward the process to the 'child' entities of the current object.
+		for passenger in self.allPassengers {
+			(passenger as? Passenger)?.saveEntityAsNotDeprecated()
 		}
 	}
 
-For more information about **deprecated entities** please read the **Database matching an API** section.
-
+**Remark:** If a model class does not have any child relations it is not required to override this function.

@@ -25,7 +25,7 @@ Here is an implementation of the function checking the lastest `update_at`:
 
 Due to the _cascading process_ if a parent entity _should **NOT** be updated_ then its child entities shouldn't either.
 
-In order to **avoid useless actions** the update verification will _stop at the first valid and already updated parent_ object.
+In order to **avoid useless actions** the update verification will _stop at the first valid and already updated parent_.
 Its children will not get updated and the DKDBManager will not even ask them if they should be.
 
 **TIP**

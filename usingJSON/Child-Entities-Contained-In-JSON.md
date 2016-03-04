@@ -3,7 +3,7 @@ Meaning, the NSDictionary object used to create a parent entity should also cont
 
 With such structure, the DKDBManager implements a _cascading process_ to create, update, save and delete child entities.
 
-The function [updateWithDictionary:inContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Categories/NSManagedObject+DKDBManager.html#//api/name/updateWithDictionary:inContext:) should be used to forward the CRUD process to the child classes.
+The function [updateWithDictionary:inContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Categories/NSManagedObject+DKDBManager.html#//api/name/updateWithDictionary:inContext:) should be used to forward the CRUD process to the child classes.
 
 	override func updateWithDictionary(dictionary: [NSObject : AnyObject]?, inContext savingContext: NSManagedObjectContext) {
 		super.updateWithDictionary(dictionary, inContext: savingContext)
@@ -17,4 +17,4 @@ The function [updateWithDictionary:inContext:](http://cocoadocs.org/docsets/DKDB
 		self.mutableSetValueForKey("passengers").addObjectsFromArray(passengers)
 	}
 
-If you need to give extra values to the child entities, add them into the dictionary you use to create them. Update accordingly the [updateWithDictionary:inContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Categories/NSManagedObject+DKDBManager.html#//api/name/updateWithDictionary:inContext:) function of the child model class.
+If you need to give extra values to the child entities, add them into the dictionary you use to create them. Update accordingly the [updateWithDictionary:inContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Categories/NSManagedObject+DKDBManager.html#//api/name/updateWithDictionary:inContext:) function of the child model class.

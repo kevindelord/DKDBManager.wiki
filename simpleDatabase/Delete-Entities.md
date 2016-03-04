@@ -1,6 +1,6 @@
 ## How to delete one entity
 
-### [deleteEntityWithReason:inContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Categories/NSManagedObject+DKDBManager.html#//api/name/deleteEntityWithReason:inContext:)
+### [deleteEntityWithReason:inContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Categories/NSManagedObject+DKDBManager.html#//api/name/deleteEntityWithReason:inContext:)
 
 As [explained earlier](https://github.com/kevindelord/DKDBManager/wiki/Using-Contexts), when you want to create, update or delete entities, you need a saving context.
 
@@ -12,19 +12,19 @@ The first parameter should explain why the entity is getting removed from the lo
 
 ## How to delete multiple entities
 
-### [deleteAllEntitiesInContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Classes/DKDBManager.html#//api/name/deleteAllEntitiesInContext:)
+### [deleteAllEntitiesInContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Classes/DKDBManager.html#//api/name/deleteAllEntitiesInContext:)
 
 If you want to be more radical and remove all entities for the current class you use this function.
 
 	Plane.deleteAllEntities(savingContext)
 
-### [deleteAllEntitiesForClass:inContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Classes/DKDBManager.html#//api/name/deleteAllEntitiesForClass:inContext:)
+### [deleteAllEntitiesForClass:inContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Classes/DKDBManager.html#//api/name/deleteAllEntitiesForClass:inContext:)
 
 You can also use this function to remove all entities for one given class.
 
 	DKDBManager.deleteAllEntitiesForClass(Plane, inContext: savingContext)
 
-### [deleteAllEntitiesInContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Classes/DKDBManager.html#//api/name/deleteAllEntitiesInContext:)
+### [deleteAllEntitiesInContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Classes/DKDBManager.html#//api/name/deleteAllEntitiesInContext:)
 
 **Attention**, this will delete _all_ entities for _all_ classes will be deleted.
 

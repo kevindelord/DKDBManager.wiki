@@ -1,10 +1,10 @@
 To **create** new entities from a JSON you need to have your data inside a NSDictionary object.
 
-If your models are correctly configured, the functions [primaryPredicateWithDictionary:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Categories/NSManagedObject+DKDBManager.html#//api/name/primaryPredicateWithDictionary:) and [updateWithDictionary:inContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Categories/NSManagedObject+DKDBManager.html#//api/name/updateWithDictionary:inContext:) will be called. The manager will either create a new entity or update an existing one.
+If your models are correctly configured, the functions [primaryPredicateWithDictionary:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Categories/NSManagedObject+DKDBManager.html#//api/name/primaryPredicateWithDictionary:) and [updateWithDictionary:inContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Categories/NSManagedObject+DKDBManager.html#//api/name/updateWithDictionary:inContext:) will be called. The manager will either create a new entity or update an existing one.
 
 And then use one of the following functions:
 
-### [createEntityFromDictionary:inContext:completion:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Categories/NSManagedObject+DKDBManager.html#//api/name/createEntityFromDictionary:inContext:completion:)
+### [createEntityFromDictionary:inContext:completion:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Categories/NSManagedObject+DKDBManager.html#//api/name/createEntityFromDictionary:inContext:completion:)
 
 	let planeJSON = ["origin":"Paris", "destination":"London"]
 	Plane.createEntityFromDictionary(planeJSON, inContext: savingContext, completion: { (newPlane: AnyObject?, state: DKDBManagedObjectState) in
@@ -21,14 +21,14 @@ And then use one of the following functions:
 
 To learn more about the `.Save` and `.Delete` states, please see this [page](TODO)
 
-### [createEntityFromDictionary:inContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Categories/NSManagedObject+DKDBManager.html#//api/name/createEntityFromDictionary:inContext:)
+### [createEntityFromDictionary:inContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Categories/NSManagedObject+DKDBManager.html#//api/name/createEntityFromDictionary:inContext:)
 
 	let planeJSON = ["origin":"Paris", "destination":"London"]
 	let plane = Plane.createEntityFromDictionary(planeJSON, inContext: savingContext)
 
 If you have multiple entities inside one array use:
 
-### [createEntitiesFromArray:inContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Categories/NSManagedObject+DKDBManager.html#//api/name/createEntitiesFromArray:inContext:)
+### [createEntitiesFromArray:inContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Categories/NSManagedObject+DKDBManager.html#//api/name/createEntitiesFromArray:inContext:)
 
 	let planesJSON = [["origin":"Paris", "destination":"London"], ["origin":"Tokyo", "destination":"Sydney"]]
 	let planes = Plane.createEntitiesFromArray(planesJSON, inContext: savingContext)

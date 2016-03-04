@@ -1,6 +1,6 @@
 At every app start, the CoreData stack needs to be initialised.
 
-### [setup](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Classes/DKDBManager.html#//api/name/setup)
+### [setup](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Classes/DKDBManager.html#//api/name/setup)
 
 Setup, and reset if needed, the datamodel using an auto migrating system.
 
@@ -14,7 +14,7 @@ The database filename will be generated from the app bundle identifier.
 		return true
 	}
 
-### [cleanUp](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Classes/DKDBManager.html#//api/name/cleanUp)
+### [cleanUp](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Classes/DKDBManager.html#//api/name/cleanUp)
 
 Function to clean up the CoreData stack, the defaults contexts and error handlers.
 
@@ -24,7 +24,7 @@ Function to clean up the CoreData stack, the defaults contexts and error handler
 
 #### See also
 
-- [setupDatabaseWithName:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Classes/DKDBManager.html#//api/name/setupDatabaseWithName:)
-- [setupDatabaseWithName:didResetDatabase:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Classes/DKDBManager.html#//api/name/setupDatabaseWithName:didResetDatabase:)
+- [setupDatabaseWithName:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Classes/DKDBManager.html#//api/name/setupDatabaseWithName:)
+- [setupDatabaseWithName:didResetDatabase:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Classes/DKDBManager.html#//api/name/setupDatabaseWithName:didResetDatabase:)
 
 You could also subclass the DKDBManager and wrap the functions in a dedicated class.

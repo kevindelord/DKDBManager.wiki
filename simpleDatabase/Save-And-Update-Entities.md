@@ -1,6 +1,6 @@
 ## Asynchronous Save
 
-### [saveWithBlock:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Classes/DKDBManager.html#//api/name/saveWithBlock:)
+### [saveWithBlock:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Classes/DKDBManager.html#//api/name/saveWithBlock:)
 
 As [explained earlier](https://github.com/kevindelord/DKDBManager/wiki/Using-Contexts), when you want to create, update or delete entities, you need a saving context.
 
@@ -25,7 +25,7 @@ At the end of this block, all performed operations will be saved ( or 'merged' )
 
 ## Asynchronous Save With Completion
 
-### [saveWithBlock:completion:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Classes/DKDBManager.html#//api/name/saveWithBlock:completion:)
+### [saveWithBlock:completion:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Classes/DKDBManager.html#//api/name/saveWithBlock:completion:)
 
 To perform an action after this save block is completed, you can fill in a completion block:
 
@@ -44,7 +44,7 @@ As the completion block is called on the main thread, it is safe to trigger UI u
 
 ## Synchronous Save
 
-### [saveWithBlockAndWait](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Classes/DKDBManager.html#//api/name/saveWithBlockAndWait:)
+### [saveWithBlockAndWait](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Classes/DKDBManager.html#//api/name/saveWithBlockAndWait:)
 
 It is also possible to synchronously executes and saves modifications into the persistent store.
 

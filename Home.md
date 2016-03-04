@@ -1,6 +1,6 @@
 ### Setup
 
-* [Installation](https://github.com/kevindelord/DKDBManager/wiki/Installing-DKDBManager) 
+* [Installation](https://github.com/kevindelord/DKDBManager/wiki/Install-DKDBManager)
 * [Getting Started](https://github.com/kevindelord/DKDBManager/wiki/Getting-Started)
 
 ### Configuration

@@ -1,45 +1,34 @@
-### Invalid model entities
-
 The DKDBManager allows you to define whether an entity is invalid or not.
 
-During the CRUD process an entity is tested to verify its validity. If [- invalidReason](http://cocoadocs.org/docsets/DKDBManager/0.5.2/Categories/NSManagedObject+DKDBManager.html#//api/name/deleteIfInvalid) returns nil, no `invalidReason` has been found. Otherwise the reason will automatically be used and logged by the function [- deleteEntityWithReason:](http://cocoadocs.org/docsets/DKDBManager/0.5.2/Categories/NSManagedObject+DKDBManager.html#//api/name/deleteEntityWithReason:).
+### [invalidReason](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Categories/NSManagedObject+DKDBManager.html#//api/name/invalidReason)
 
-The function [- invalidReason](http://cocoadocs.org/docsets/DKDBManager/0.5.2/Categories/NSManagedObject+DKDBManager.html#//api/name/deleteIfInvalid) must be implemented inside a NSManagedObject subclass.
+Override this function to verify the validity of an entity; default returns nil.
 
-Here is an example of implementation:
+During the CRUD process an entity is tested to verify its validity. If returned nil, no `invalidReason` has been found. Otherwise the reason will automatically be used and logged by the function [deleteEntityWithReason:inContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Categories/NSManagedObject+DKDBManager.html#//api/name/deleteEntityWithReason:inContext:).
 
-	public override func invalidReason() -> String! {
+Depending on the app and its architecture some entities could become invalid when something important has been removed or updated. This function is called to verify that.
+
+The super function should be called.
+
+Here is an example of implementation for a `Baggage`:
+
+	override func invalidReason() -> String? {
 		// Check the super class first.
 		if let invalidReason = super.invalidReason() {
 			return invalidReason
 		}
 
 		// Then verify the current required attributes.
-		if (self.image == nil) {
-			return "missing full screen image URL"	
+		guard let weight = self.weight as? Int where (weight > 0) else {
+			return "Invalid weight"
 		}
-		if (self.pages.count == 0) {
-			return "invalid relation with: Page - no entities found"
-		}
+
+		// valid baggage.
 		return nil
 	}
 
-If this function has been implemented, you can also manually delete invalid entities: [- deleteIfInvalid](http://cocoadocs.org/docsets/DKDBManager/0.5.2/Categories/NSManagedObject+DKDBManager.html#//api/name/deleteIfInvalid)
+### [deleteIfInvalidInContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Categories/NSManagedObject+DKDBManager.html#//api/name/deleteIfInvalidInContext:)
 
-	aBook.deleteIfInvalid()
+Check and delete the current entity if invalid within a given context.
 
-Depending on the app and its architecture some entities could get invalid when something important has been removed or updated.
-Or some could also become invalid after `removing the deprecated entities`.
-If this is the case you have to check the deprecated entities manually.
-
-To do so use the function [- deleteIfInvalid](http://cocoadocs.org/docsets/DKDBManager/0.5.2/Categories/NSManagedObject+DKDBManager.html#//api/name/deleteIfInvalid) on your model objects.
-
-	class func checkAllDeprecatedEntities() {
-        //
-        // Check validity of ALL books and remove the invalid ones.
-        if let books = self.all() as? [Book] {
-            for book in books {
-                book.deleteIfInvalid()
-            }
-        }
-    }
+	aBook.deleteIfInvalidInContext(savingContext)

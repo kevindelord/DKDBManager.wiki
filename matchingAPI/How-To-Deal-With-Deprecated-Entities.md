@@ -1,6 +1,6 @@
-### Deprecated entities
+### Locally deprecated entities
 
-A **deprecated entity** is a NSManaged object not saved as `not deprecated` in the DKDBManager.
+A **locally deprecated entity** is a NSManaged object not saved as `not deprecated` in the DKDBManager.
 
 An object not saved as not deprecated is:
 
@@ -24,6 +24,24 @@ To remove the deprecated entities call the function [+ removeDeprecatedEntities]
 
 	// Save the current context to the persistent store
 	DKDBManager.saveToPersistentStoreWithCompletion() { /* Do something */}
+
+### Invalid entities after clean up
+
+Depending on the app and its architecture some entities could get invalid when something important has been removed or updated.
+Or some could also become invalid after `removing the deprecated entities`.
+If this is the case you have to check the deprecated entities manually.
+
+To do so use the function [- deleteIfInvalid](http://cocoadocs.org/docsets/DKDBManager/0.5.2/Categories/NSManagedObject+DKDBManager.html#//api/name/deleteIfInvalid) on your model objects.
+
+	class func checkAllDeprecatedEntities() {
+        //
+        // Check validity of ALL books and remove the invalid ones.
+        if let books = self.all() as? [Book] {
+            for book in books {
+                book.deleteIfInvalid()
+            }
+        }
+    }
 
 ### Save as not deprecated when nothing changed
 

@@ -26,8 +26,8 @@
 
 * [Concept](https://github.com/kevindelord/DKDBManager/wiki/Database-Matching-API-Concept)
 * [Avoiding useless update processes](https://github.com/kevindelord/DKDBManager/wiki/Avoiding-Useless-Update-Processes)
-* [Dealing with locally deprecated entities](https://github.com/kevindelord/DKDBManager/wiki/Locally-Deprecated-Entities)
 * [How to invalidate entities](https://github.com/kevindelord/DKDBManager/wiki/How-To-Invalidate-Entities)
+* [Dealing with locally deprecated entities](https://github.com/kevindelord/DKDBManager/wiki/Locally-Deprecated-Entities)
 
 ### Other Resources
 

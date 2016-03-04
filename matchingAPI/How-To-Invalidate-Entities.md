@@ -35,4 +35,4 @@ This function verifies the validity of the current entity with the function `inv
 
 	aBook.deleteIfInvalidInContext(savingContext)
 
-You might need to manually call this method when [removing locally deprecated entities](https://github.com/kevindelord/DKDBManager/wiki/How-To-Deal-With-Deprecated-Entities#deleteIfInvalidInContext).
+You might need to manually call this method when [removing locally deprecated entities](https://github.com/kevindelord/DKDBManager/wiki/How-To-Deal-With-Deprecated-Entities#deleteifinvalidincontext).

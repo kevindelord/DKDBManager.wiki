@@ -34,4 +34,6 @@ But what about entities that do not exist anymore in the API? What about badly u
 The DKDBManager helps you deal with those cases just by implementing a few additional functions.
 
 
-+ CRUD functions
+- saveEntityAsNotDeprecated
+- invalidReason
+- shouldUpdateEntityWithDictionary:inContext:

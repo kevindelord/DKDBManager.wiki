@@ -45,7 +45,7 @@ But what about the entities that do not exist anymore in the API?
 
 For example, one day you received information about a plane, but the day after you do not? Your local database will have a zombie entry that it does not know it should be removed.
 
-* [Learn how to dealing with deprecated entities](https://github.com/kevindelord/DKDBManager/wiki/How-To-Deal-With-Deprecated-Entities)
+* [Learn how to dealing with deprecated entities](https://github.com/kevindelord/DKDBManager/wiki/Locally-Deprecated-Entities)
 
 ### Invalid entries
 

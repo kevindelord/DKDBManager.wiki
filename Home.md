@@ -24,7 +24,7 @@
 
 ### Database matching an API
 
-* [Concept](https://github.com/kevindelord/DKDBManager/wiki/Matching-API-Concept)
+* [Concept](https://github.com/kevindelord/DKDBManager/wiki/Database-Matching-API-Concept)
 * [Avoiding useless update processes](https://github.com/kevindelord/DKDBManager/wiki/Avoiding-Useless-Update-Processes)
 * [Dealing with deprecated entities](https://github.com/kevindelord/DKDBManager/wiki/How-To-Deal-With-Deprecated-Entities)
 * [How to invalidate entities](https://github.com/kevindelord/DKDBManager/wiki/How-To-Invalidate-Entities)

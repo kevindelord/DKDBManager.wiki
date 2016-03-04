@@ -11,7 +11,7 @@ For example; is the `updated_at` field the same in the JSON and in the local dat
 
 - Otherwise return `true` and the [- updateWithDictionary:](http://cocoadocs.org/docsets/DKDBManager/0.5.2/Categories/NSManagedObject+DKDBManager.html#//api/name/updateWithDictionary:) function will be called.
 
-Due to the _cascade process_ if a parent entity _should **NOT** be updated_ then its child entities shouldn't either.
+Due to the _cascading process_ if a parent entity _should **NOT** be updated_ then its child entities shouldn't either.
 
 In order to **avoid useless actions** the update verification will _stop at the first valid and already updated parent_ object.
 Its children will not get updated and the DKDBManager will not even ask them if they should be.

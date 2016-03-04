@@ -28,7 +28,7 @@ To remove the deprecated entities call the function [+ removeDeprecatedEntities]
 ### Save as not deprecated when nothing changed
 
 If an entity did not change in the backend but is still sent through the API, your local database needs to save it as not deprecated.
-But, as explained previously, if nothing changed the _cascade update process_ will stop on the first entity and not forward the process to its children.
+But, as explained previously, if nothing changed the _cascading update process_ will stop on the first entity and not forward the process to its children.
 By doing so they won't get updated nor saved as not deprecated.
 
 When the [+ removeDeprecatedEntities](http://cocoadocs.org/docsets/DKDBManager/0.5.2/Classes/DKDBManager.html#//api/name/removeDeprecatedEntities) occurs those unsaved entities will be removed.
@@ -41,7 +41,7 @@ For more information, see the **How to deal with child entities** section.
 
 When a parent entity got **saved as not deprecated** (manually or through the CRUD process) the [- updateWithDictionary:](http://cocoadocs.org/docsets/DKDBManager/0.5.2/Categories/NSManagedObject+DKDBManager.html#//api/name/updateWithDictionary:) function is not called and no CRUD logic reaches the child entities.
 
-To complete the _cascade process_ to save the child entities, each model class should implement the [- saveEntityAsNotDeprecated](http://cocoadocs.org/docsets/DKDBManager/0.5.2/Categories/NSManagedObject+DKDBManager.html#//api/name/saveEntityAsNotDeprecated) method and forward it to its children.
+To complete the _cascading process_ to save the child entities, each model class should implement the [- saveEntityAsNotDeprecated](http://cocoadocs.org/docsets/DKDBManager/0.5.2/Categories/NSManagedObject+DKDBManager.html#//api/name/saveEntityAsNotDeprecated) method and forward it to its children.
 
 	public override func saveEntityAsNotDeprecated() {
 		// Method to save/store the current object AND all its child relations as not deprecated.

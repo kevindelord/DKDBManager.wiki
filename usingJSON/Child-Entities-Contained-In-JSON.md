@@ -1,7 +1,7 @@
 The recommended logic about child entities is to directly add their information in their parent's data.
 Meaning, the NSDictionary object used to create a parent entity should also contains the information to create the child entities.
 
-With such structure, the DKDBManager implements a _cascade process_ to create, update, save and delete child entities.
+With such structure, the DKDBManager implements a _cascading process_ to create, update, save and delete child entities.
 
 The function [updateWithDictionary:inContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Categories/NSManagedObject+DKDBManager.html#//api/name/updateWithDictionary:inContext:) should be used to forward the CRUD process to the child classes.
 

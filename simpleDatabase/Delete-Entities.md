@@ -36,7 +36,7 @@ The CRUD process or a specific user action might needs to **delete an entity**.
 
 In most cases, if a parent entity is removed, the child entities need to be removed as well.
 
-Following this concept of _cascade removal_, the developer can easily remove a complete structure of entities.
+Following this concept of _cascading removal_, the developer can easily remove a complete structure of entities.
 
 **For example:**
 

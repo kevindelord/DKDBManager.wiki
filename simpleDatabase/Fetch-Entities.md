@@ -33,6 +33,8 @@ Magical Record provides [much and more functions](https://github.com/magicalpand
 
 ## Retrieve an entity from another context
 
+### [entityInContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Categories/NSManagedObject+DKDBManager.html#//api/name/entityInContext:)
+
 In case you would like to use an entity fetched from the main context inside another context, you must retrieve this entity again.
 
 	let plane = Plane.MR_findFirst()
@@ -43,10 +45,8 @@ In case you would like to use an entity fetched from the main context inside ano
 		let localPlane = plane.entityInContext(savingContext)
 	}
 
-Documentation: [entityInContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Categories/NSManagedObject+DKDBManager.html#//api/name/entityInContext:)
+### [entityInDefaultContext](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Categories/NSManagedObject+DKDBManager.html#//api/name/entityInDefaultContext)
 
 Once you are back on the main thread within the default context, you might need to fetch the entity again:
 
 	plane = plane.entityInDefaultContext()
-
-Documentation: [entityInDefaultContext](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Categories/NSManagedObject+DKDBManager.html#//api/name/entityInDefaultContext)

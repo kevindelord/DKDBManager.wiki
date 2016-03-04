@@ -1,5 +1,7 @@
 ## Create a new entry using a new saving context
 
+### [createEntityInContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Categories/NSManagedObject+DKDBManager.html#//api/name/createEntityInContext:)
+
 To create an entity into the local persistent store you need to 'be' in a savingContext.
 
 To do so use the appropriate DKDBManager functions.
@@ -17,8 +19,6 @@ To do so use the appropriate DKDBManager functions.
 At the end of this execution block, all changes will saved ( or 'merged' ) into the default context.
 
 After that, a new `Plane` entity will be available on the main thread within the default context.
-
-Documentation: [createEntityInContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Categories/NSManagedObject+DKDBManager.html#//api/name/createEntityInContext:)
 
 ### Different saving methods
 

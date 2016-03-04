@@ -1,5 +1,7 @@
 ## Asynchronous Save
 
+### [saveWithBlock:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Classes/DKDBManager.html#//api/name/saveWithBlock:)
+
 As [explained earlier](https://github.com/kevindelord/DKDBManager/wiki/Using-Contexts), when you want to create, update or delete entities, you need a saving context.
 
 You cannot use an entity fetched from the default context into the new one. You need to fetch it again from the current context using `entityInContext`
@@ -21,9 +23,9 @@ Because the saving block in executed on another thread using another context, yo
 
 At the end of this block, all performed operations will be saved ( or 'merged' ) into the Default Context and usable on the main thread.
 
-Documentation: [DKDBManager.saveWithBlock:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Classes/DKDBManager.html#//api/name/saveWithBlock:)
-
 ## Asynchronous Save With Completion
+
+### [saveWithBlock:completion:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Classes/DKDBManager.html#//api/name/saveWithBlock:completion:)
 
 To perform an action after this save block is completed, you can fill in a completion block:
 
@@ -40,9 +42,9 @@ To perform an action after this save block is completed, you can fill in a compl
 
 As the completion block is called on the main thread, it is safe to trigger UI updates.
 
-Documentation: [DKDBManager.saveWithBlock:completion:](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Classes/DKDBManager.html#//api/name/saveWithBlock:completion:)
-
 ## Synchronous Save
+
+### [saveWithBlockAndWait](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Classes/DKDBManager.html#//api/name/saveWithBlockAndWait:)
 
 It is also possible to synchronously executes and saves modifications into the persistent store.
 
@@ -58,7 +60,6 @@ Nonetheless, this is very useful when you're managing your own threads/queues an
 	}
 	self.tableView.reloadData()
 
-Documentation: [DKDBManager.saveWithBlockAndWait](http://cocoadocs.org/docsets/DKDBManager/0.6.3/Classes/DKDBManager.html#//api/name/saveWithBlockAndWait:)
 
 ## Make it small
 

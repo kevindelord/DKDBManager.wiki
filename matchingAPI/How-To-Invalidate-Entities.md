@@ -34,3 +34,5 @@ Check and delete the current entity if invalid within a given context.
 This function verifies the validity of the current entity with the function `invalidReason`.
 
 	aBook.deleteIfInvalidInContext(savingContext)
+
+You might need to manually call this method when [removing locally deprecated entities](https://github.com/kevindelord/DKDBManager/wiki/How-To-Deal-With-Deprecated-Entities#deleteIfInvalidInContext).

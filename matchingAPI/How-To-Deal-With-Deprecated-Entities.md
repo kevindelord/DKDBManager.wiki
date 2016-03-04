@@ -6,39 +6,41 @@ An object not saved as not deprecated is:
 
 - An object where the CRUD process *didn't go through* (isn't sent by the API anymore?).
 
-- An object marked as invalid (see **Invalid model entities** section).
+- An object marked as invalid (see [Invalid model entities](https://github.com/kevindelord/DKDBManager/wiki/How-To-Invalidate-Entities) section).
 
-- An object where a manual [- saveEntityAsNotDeprecated](http://cocoadocs.org/docsets/DKDBManager/0.5.2/Categories/NSManagedObject+DKDBManager.html#//api/name/saveEntityAsNotDeprecated) did not occur.
+- An object not marked as _not deprecated_ in the DKDBManager.
 
 - An object where the CRUD process has a state that equals to `.Delete`
 
-### Remove deprecated methods
+### [removeDeprecatedEntitiesInContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Classes/DKDBManager.html#//api/name/removeDeprecatedEntitiesInContext:)
 
-To remove the deprecated entities call the function [+ removeDeprecatedEntities](http://cocoadocs.org/docsets/DKDBManager/0.5.2/Classes/DKDBManager.html#//api/name/removeDeprecatedEntities) after the CRUD process (when refreshing the local database from an API) and before `saving` the current context to the persistent store.
+Remove all deprecated entities for every model class within a specific context.
 
-	// CRUD process
-	DKDBManager.createEntityFromDictionary(data)
+Call this function within a saving context after executing the CRUD process (e.g refreshing the local database from an API).
 
-	// Remove all deprecated entities (not set as 'not deprecated')
-	DKDBManager.removeDeprecatedEntities()
+	DKDBManager.saveWithBlock { (savingContext: NSManagedObjectContext) in
 
-	// Save the current context to the persistent store
-	DKDBManager.saveToPersistentStoreWithCompletion() { /* Do something */}
+		// CRUD process
+		Plane.createEntityFromDictionary(data, inContext:savingContext)
 
-### Invalid entities after clean up
+		// Remove all deprecated entities (not set as 'not deprecated')
+		DKDBManager.removeDeprecatedEntities()
+
+	}
+
+### [deleteIfInvalidInContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Categories/NSManagedObject+DKDBManager.html#//api/name/deleteIfInvalidInContext:)
 
 Depending on the app and its architecture some entities could get invalid when something important has been removed or updated.
-Or some could also become invalid after `removing the deprecated entities`.
-If this is the case you have to check the deprecated entities manually.
+Moreover, some could also become _invalid_ after `removing the deprecated entities`.
 
-To do so use the function [- deleteIfInvalid](http://cocoadocs.org/docsets/DKDBManager/0.5.2/Categories/NSManagedObject+DKDBManager.html#//api/name/deleteIfInvalid) on your model objects.
+In such case, you have to check and remove the deprecated entities manually using [deleteIfInvalidInContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Categories/NSManagedObject+DKDBManager.html#//api/name/deleteIfInvalidInContext:).
 
-	class func checkAllDeprecatedEntities() {
-        //
-        // Check validity of ALL books and remove the invalid ones.
-        if let books = self.all() as? [Book] {
-            for book in books {
-                book.deleteIfInvalid()
+	class func checkAllDeprecatedEntities(inContext savingContext: NSManagedObjectContext) {
+
+        // Check validity of all planes and remove the invalid ones.
+        if let planes = self.allInContext(savingContext) as? [Plane] {
+            for plane in planes {
+                plane.deleteIfInvalidInContext(savingContext)
             }
         }
     }

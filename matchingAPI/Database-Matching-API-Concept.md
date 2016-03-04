@@ -59,7 +59,7 @@ For example, a plane that does not have an origin is invalid. It should be remov
 
 What about unchanged values and useless update processes?
 
-For example, thanks to a `last_update` field you know that nothing change on a specifc entry.
+For example, thanks to a `updated_at` field you know that nothing change on a specifc entry.
 It is quite useless to start the CRUD process on this entity and its child. 
 
 * [See how to avoid useless update processes](https://github.com/kevindelord/DKDBManager/wiki/Avoiding-Useless-Update-Processes)

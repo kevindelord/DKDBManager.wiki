@@ -61,7 +61,7 @@ Problem: when the [removeDeprecatedEntitiesInContext:](http://cocoadocs.org/docs
 To avoid such problems, override this function, call the `super` function and forward the process to every child entities.
 
 	override func saveEntityAsNotDeprecated() {
-		// Call the super function to store the current object
+		// Call the super function to store the identifier of current object as 'not deprecated'.
 		super.saveEntityAsNotDeprecated()
 
 		// Forward the process to the 'child' entities of the current object.

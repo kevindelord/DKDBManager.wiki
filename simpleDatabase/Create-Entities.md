@@ -12,8 +12,8 @@ To do so use the appropriate DKDBManager functions.
         // Everything done in this block will occur on a background thread.
 
 		let plane = Plane.createEntityInContext(savingContext)
-		plane.origin = "London"
-        plane.destination = "Paris"
+		plane?.origin = "London"
+        plane?.destination = "Paris"
 	}
 
 At the end of this execution block, all changes will saved ( or 'merged' ) into the default context.

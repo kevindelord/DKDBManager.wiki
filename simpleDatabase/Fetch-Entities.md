@@ -42,7 +42,7 @@ In case you would like to use an entity fetched from the main context inside ano
 	DKDBManager.saveWithBlock { (savingContext: NSManagedObjectContext) in
 		// Executed on background thread
 		// Retrieve the `plane` entity from the new (saving) context
-		let localPlane = plane.entityInContext(savingContext)
+		let localPlane = plane?.entityInContext(savingContext)
 	}
 
 ### [entityInDefaultContext](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Categories/NSManagedObject+DKDBManager.html#//api/name/entityInDefaultContext)

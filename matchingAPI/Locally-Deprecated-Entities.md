@@ -14,7 +14,7 @@ An object not saved as not deprecated is:
 
 Remove all deprecated entities for every model class within a specific context.
 
-Call this function within a saving context after executing the CRUD process (e.g refreshing the local database from an API).
+Call this function **within the same saving context** than the one that executed the CRUD process (e.g refreshing the local database from an API).
 
 	DKDBManager.saveWithBlock { (savingContext: NSManagedObjectContext) in
 
@@ -24,6 +24,12 @@ Call this function within a saving context after executing the CRUD process (e.g
 		// Remove all deprecated entities (not set as 'not deprecated')
 		DKDBManager.removeDeprecatedEntitiesInContext(savingContext)
 	}
+
+#### Important
+
+This logic compares the _NSManagedObjectID_ of the entities before and after the CRUD process. But as the value of all _ObjectID_ changes when saving to the persistent store, the stored identifiers are invalid outside of the saving context they were created in.
+
+Be careful when using this function, it could add some nasty side effects.
 
 See also:
 

@@ -19,7 +19,7 @@ Call this function **within the same saving context** than the one that executed
 	DKDBManager.saveWithBlock { (savingContext: NSManagedObjectContext) in
 
 		// CRUD process
-		Plane.createEntityFromDictionary(data, inContext:savingContext)
+		Plane.crudEntityWithDictionary(data, inContext:savingContext)
 
 		// Remove all deprecated entities (not set as 'not deprecated')
 		DKDBManager.removeDeprecatedEntitiesInContext(savingContext)

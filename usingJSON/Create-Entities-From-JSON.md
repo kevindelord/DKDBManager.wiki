@@ -4,10 +4,10 @@ If your models are correctly configured, the functions [primaryPredicateWithDict
 
 And then use one of the following functions:
 
-### [createEntityFromDictionary:inContext:completion:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Categories/NSManagedObject+DKDBManager.html#//api/name/createEntityFromDictionary:inContext:completion:)
+### [crudEntityWithDictionary:inContext:completion:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Categories/NSManagedObject+DKDBManager.html#//api/name/crudEntityWithDictionary:inContext:completion:)
 
 	let planeJSON = ["origin":"Paris", "destination":"London"]
-	Plane.createEntityFromDictionary(planeJSON, inContext: savingContext, completion: { (newPlane: AnyObject?, state: DKDBManagedObjectState) in
+	Plane.crudEntityWithDictionary(planeJSON, inContext: savingContext, completion: { (newPlane: AnyObject?, state: DKDBManagedObjectState) in
 
 		// The CRUDed entity is referenced in the `newPlane`.
 		// Its actual state is described as follow:
@@ -21,14 +21,14 @@ And then use one of the following functions:
 
 To learn more about the `.Save` and `.Delete` states, please see this [page](TODO)
 
-### [createEntityFromDictionary:inContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Categories/NSManagedObject+DKDBManager.html#//api/name/createEntityFromDictionary:inContext:)
+### [crudEntityWithDictionary:inContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Categories/NSManagedObject+DKDBManager.html#//api/name/crudEntityWithDictionary:inContext:)
 
 	let planeJSON = ["origin":"Paris", "destination":"London"]
-	let plane = Plane.createEntityFromDictionary(planeJSON, inContext: savingContext)
+	let plane = Plane.crudEntityWithDictionary(planeJSON, inContext: savingContext)
 
 If you have multiple entities inside one array use:
 
-### [createEntitiesFromArray:inContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Categories/NSManagedObject+DKDBManager.html#//api/name/createEntitiesFromArray:inContext:)
+### [crudEntitiesWithArray:inContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Categories/NSManagedObject+DKDBManager.html#//api/name/crudEntitiesWithArray:inContext:)
 
 	let planesJSON = [["origin":"Paris", "destination":"London"], ["origin":"Tokyo", "destination":"Sydney"]]
-	let planes = Plane.createEntitiesFromArray(planesJSON, inContext: savingContext)
+	let planes = Plane.crudEntitiesWithArray(planesJSON, inContext: savingContext)

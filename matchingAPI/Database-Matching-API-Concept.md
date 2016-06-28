@@ -35,7 +35,7 @@ Here is an example of data structure with `planes` containing `passengers` havin
 
 Once you got this JSON object in your code, use the _CRUD_ process on the `Plane` class:
 
-	Plane.createEntityFromDictionary(dictionary, inContext: savingContext)
+	Plane.crudEntitiyWithDictionary(dictionary, inContext: savingContext)
 
  If the function `updateWithDictionary:InContext:` forwards correctly the CRUD process to its child entities (as explained [here](https://github.com/kevindelord/DKDBManager/wiki/Child-Entities-Contained-In-JSON)), the plane, its passengers and their baggages will be created.
 
@@ -60,6 +60,6 @@ For example, a plane that does not have an origin is invalid. It should be remov
 What about unchanged values and useless update processes?
 
 For example, thanks to a `updated_at` field you know that nothing change on a specifc entry.
-It is quite useless to start the CRUD process on this entity and its child. 
+It is quite useless to start the CRUD process on this entity and its child.
 
 * [See how to avoid useless update processes](https://github.com/kevindelord/DKDBManager/wiki/Avoiding-Useless-Update-Processes)

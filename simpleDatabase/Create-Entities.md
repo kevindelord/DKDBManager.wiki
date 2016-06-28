@@ -1,6 +1,6 @@
 ## Create a new entry using a new saving context
 
-### [crudEntityInContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Categories/NSManagedObject+DKDBManager.html#//api/name/crudEntityInContext:)
+### [crudEntityInContext:](http://cocoadocs.org/docsets/DKDBManager/0.7.0/Categories/NSManagedObject+DKDBManager.html#//api/name/crudEntityInContext:)
 
 To create an entity into the local persistent store you need to 'be' in a savingContext.
 

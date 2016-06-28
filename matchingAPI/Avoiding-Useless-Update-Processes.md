@@ -1,6 +1,6 @@
 Sometimes you might need to update just some entities and not all of them. But how can you do so when the CRUD process iterates through the whole JSON structure entity by entity?
 
-### [shouldUpdateEntityWithDictionary:inContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Categories/NSManagedObject+DKDBManager.html#//api/name/shouldUpdateEntityWithDictionary:inContext:)
+### [shouldUpdateEntityWithDictionary:inContext:](http://cocoadocs.org/docsets/DKDBManager/0.7.0/Categories/NSManagedObject+DKDBManager.html#//api/name/shouldUpdateEntityWithDictionary:inContext:)
 
 Override this function to inform the manager whether it should update the current entity or not.
 
@@ -10,8 +10,8 @@ You can use the current entity and the parameter to check if an update is needed
 For example you might want to verify the `updated_at` attribute or a version number from the given dictionary against the current entity.
 
 - If they match then return `false` to NOT update the entity and avoid some useless actions.
- 
-- Otherwise return `true` and the current entity will be updated with the [updateWithDictionary:inContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Categories/NSManagedObject+DKDBManager.html#//api/name/updateWithDictionary:inContext:) function.
+
+- Otherwise return `true` and the current entity will be updated with the [updateWithDictionary:inContext:](http://cocoadocs.org/docsets/DKDBManager/0.7.0/Categories/NSManagedObject+DKDBManager.html#//api/name/updateWithDictionary:inContext:) function.
 
 Here is an implementation of the function checking the lastest `update_at`:
 

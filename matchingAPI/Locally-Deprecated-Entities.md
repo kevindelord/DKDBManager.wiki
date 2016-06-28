@@ -10,7 +10,7 @@ An object not saved as not deprecated is:
 
 - An object where the CRUD process has a state that equals to `.Delete`
 
-### [removeDeprecatedEntitiesInContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Classes/DKDBManager.html#//api/name/removeDeprecatedEntitiesInContext:)
+### [removeDeprecatedEntitiesInContext:](http://cocoadocs.org/docsets/DKDBManager/0.7.0/Classes/DKDBManager.html#//api/name/removeDeprecatedEntitiesInContext:)
 
 Remove all deprecated entities for every model class within a specific context.
 
@@ -33,14 +33,14 @@ Be careful when using this function, it could add some nasty side effects.
 
 See also:
 
-- [removeDeprecatedEntitiesInContext:forClass:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Classes/DKDBManager.html#//api/name/removeDeprecatedEntitiesInContext:forClass:)
+- [removeDeprecatedEntitiesInContext:forClass:](http://cocoadocs.org/docsets/DKDBManager/0.7.0/Classes/DKDBManager.html#//api/name/removeDeprecatedEntitiesInContext:forClass:)
 
-### [deleteIfInvalidInContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Categories/NSManagedObject+DKDBManager.html#//api/name/deleteIfInvalidInContext:)
+### [deleteIfInvalidInContext:](http://cocoadocs.org/docsets/DKDBManager/0.7.0/Categories/NSManagedObject+DKDBManager.html#//api/name/deleteIfInvalidInContext:)
 
 Depending on the app and its architecture some entities could get invalid when something important has been removed or updated.
 Moreover, some could also become _invalid_ after `removing the deprecated entities`.
 
-In such case, you have to check and remove the deprecated entities manually using [deleteIfInvalidInContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Categories/NSManagedObject+DKDBManager.html#//api/name/deleteIfInvalidInContext:).
+In such case, you have to check and remove the deprecated entities manually using [deleteIfInvalidInContext:](http://cocoadocs.org/docsets/DKDBManager/0.7.0/Categories/NSManagedObject+DKDBManager.html#//api/name/deleteIfInvalidInContext:).
 
 	class func checkAllDeprecatedEntities(inContext savingContext: NSManagedObjectContext) {
 
@@ -53,7 +53,7 @@ In such case, you have to check and remove the deprecated entities manually usin
     }
 
 
-### [saveEntityAsNotDeprecated](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Categories/NSManagedObject+DKDBManager.html#//api/name/saveEntityAsNotDeprecated)
+### [saveEntityAsNotDeprecated](http://cocoadocs.org/docsets/DKDBManager/0.7.0/Categories/NSManagedObject+DKDBManager.html#//api/name/saveEntityAsNotDeprecated)
 
 Override this function to store the current object and all its child relations as not deprecated.
 
@@ -62,7 +62,7 @@ But, as explained [previously](https://github.com/kevindelord/DKDBManager/wiki/A
 
 By doing so, the CRUD logic will not reach them and they will not get updated nor saved as not deprecated.
 
-Problem: when the [removeDeprecatedEntitiesInContext:](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Classes/DKDBManager.html#//api/name/removeDeprecatedEntitiesInContext:) occurs those unsaved entities will be removed.
+Problem: when the [removeDeprecatedEntitiesInContext:](http://cocoadocs.org/docsets/DKDBManager/0.7.0/Classes/DKDBManager.html#//api/name/removeDeprecatedEntitiesInContext:) occurs those unsaved entities will be removed.
 
 To avoid such problems, override this function, call the `super` function and forward the process to every child entities.
 

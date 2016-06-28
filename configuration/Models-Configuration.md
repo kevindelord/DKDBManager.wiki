@@ -41,19 +41,19 @@ Override to improve how the receiving entity is described/logged.
         return "{  origin: \(self.origin), destination: \(self.destination) }"
     }
 
-#### [sortingAttributeName](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Categories/NSManagedObject+DKDBManager.html#//api/name/sortingAttributeName)
+#### [sortingAttributeName](http://cocoadocs.org/docsets/DKDBManager/0.7.0/Categories/NSManagedObject+DKDBManager.html#//api/name/sortingAttributeName)
 
-Override to specify a default order for the [+ all](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Categories/NSManagedObject+DKDBManager.html#//api/name/all) and [+ count](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Categories/NSManagedObject+DKDBManager.html#//api/name/count) functions.
+Override to specify a default order for the [+ all](http://cocoadocs.org/docsets/DKDBManager/0.7.0/Categories/NSManagedObject+DKDBManager.html#//api/name/all) and [+ count](http://cocoadocs.org/docsets/DKDBManager/0.7.0/Categories/NSManagedObject+DKDBManager.html#//api/name/count) functions.
 
     override class func sortingAttributeName() -> String? {
         return "origin"
     }
 
-#### [verbose](http://cocoadocs.org/docsets/DKDBManager/0.6.5/Categories/NSManagedObject+DKDBManager.html#//api/name/verbose)
+#### [verbose](http://cocoadocs.org/docsets/DKDBManager/0.7.0/Categories/NSManagedObject+DKDBManager.html#//api/name/verbose)
 
 Override to toggle the log for the receiving class.
 
-If this value returns `true` and if the `DKDBManager.verbose == true` then the manager will automatically print the entities for this class during the CRUD process. The number of objects and their _(overriden)_ description will also be logged. 
+If this value returns `true` and if the `DKDBManager.verbose == true` then the manager will automatically print the entities for this class during the CRUD process. The number of objects and their _(overriden)_ description will also be logged.
 
     override class func verbose() -> Bool {
 		return true

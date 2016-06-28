@@ -4,7 +4,7 @@ Since [MagicalRecord 2.3](https://github.com/magicalpanda/MagicalRecord/wiki/Sav
 
 When working with Core Data, you will need to deal with NSManagedObjectContext.
 
-Nicely, MagicalRecord initializes, provides and uses a default NSManagedObjectContext object throughout your app. 
+Nicely, MagicalRecord initializes, provides and uses a default NSManagedObjectContext object throughout your app.
 
 This default context operates on the main thread, and is great for simple, single-threaded apps.
 
@@ -23,9 +23,11 @@ Read the dedicated [page](https://github.com/kevindelord/DKDBManager/wiki/Fetch-
 
 All saving functions provided are executed on a background thread. This way, your database management will not impact the UI performance of your app.
 
-Those functions provide a new NSManagedObjectContext. This context must be used to create, update or delete an entity.
+Those functions provide a new `NSManagedObjectContext`. This context must be used to create, update or delete an entity.
 
 In the end this context will be saved ( or 'merge' ) into the default one.
+
+![Using Contexts](https://github.com/kevindelord/DKDBManager/wiki/simpleDatabase/using-contexts.png)
 
 **TODO: picture**
 

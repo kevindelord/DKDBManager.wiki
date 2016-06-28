@@ -29,8 +29,6 @@ In the end this context will be saved ( or 'merge' ) into the default one.
 
 ![Using Contexts](https://github.com/kevindelord/DKDBManager/wiki/simpleDatabase/using-contexts.png)
 
-**TODO: picture**
-
 To learn more about saving in context, read the dedicated page: [Save And Update Entities](https://github.com/kevindelord/DKDBManager/wiki/Save-And-Update-Entities).
 
 ## Manually create new contexts

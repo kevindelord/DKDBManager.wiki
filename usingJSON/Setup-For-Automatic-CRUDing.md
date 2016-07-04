@@ -36,6 +36,10 @@ If you need the CRUD process to use a random entity in the database (that's dang
 
 Override to update the current entity with a given dictionary.
 
+Without this function the attributes of the entity will never be set nor updated.
+
+The given `dictionary` object is the same one that has been used to start the [CRUD process](https://github.com/kevindelord/DKDBManager/wiki/CRUD-Entities-From-JSON).
+
 **Remark:** The super function should be called.
 
 	override func updateWithDictionary(dictionary: [NSObject : AnyObject]?, inContext savingContext: NSManagedObjectContext) {
